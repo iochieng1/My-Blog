@@ -233,14 +233,15 @@
         </div>
         <p class="entry-kind">Self-employed · Client work</p>
         <p>
-          Working directly with business owners as sole developer: scoping
-          what the business needs, then designing, building and deploying
-          the system, and supporting it after launch.
+          Working with business owners to scope what the business needs,
+          then designing, building and delivering the system, on my own or
+          with a development partner.
         </p>
         <ul class="entry-points">
-          <li>Built the production website, SEO and backend services for
-            Ben's Tailoring, a Qatar-based tailoring business, including
-            light automation of its day-to-day operations.</li>
+          <li>Built and delivered, with a development partner, the
+            production website, SEO and backend services for Ben's
+            Tailoring, a Qatar-based tailoring business, including light
+            automation of its day-to-day operations.</li>
         </ul>
       </article>
     </section>
@@ -249,48 +250,6 @@
       <h2>Projects</h2>
 
       <h3 class="subhead" id="personal-projects">Featured projects</h3>
-
-      <article class="case case-featured">
-        <div class="case-head">
-          <h3>AuraRisk</h3>
-          <span class="case-code">Personal project · Sole developer</span>
-        </div>
-        <p>A climate-risk platform that gives communities localised flood
-          risk, early warnings and community disaster reports, on the web
-          and on mobile.</p>
-        <dl class="case-detail">
-          <div>
-            <dt>Problem</dt>
-            <dd>People in flood-prone areas need local, timely warnings,
-              not just a regional forecast.</dd>
-          </div>
-          <div>
-            <dt>Approach</dt>
-            <dd>A Go API scores flood risk from Open-Meteo rainfall, soil
-              moisture and weather codes, and serves community reports. A
-              React web map and an Expo mobile app share one TypeScript
-              client.</dd>
-          </div>
-          <div>
-            <dt>Key decision</dt>
-            <dd>Weather is cached per ~2&nbsp;km grid cell with a
-              stale-data fallback, and alerts are never sent from stale
-              data. The score is labelled as a heuristic, with confidence
-              capped at medium until it's calibrated.</dd>
-          </div>
-          <div>
-            <dt>Status</dt>
-            <dd>Pilot stage: not yet a safety-critical warning system.
-              Security and reliability hardening is merged. Calibrating the
-              risk model is next.</dd>
-          </div>
-        </dl>
-        <p class="case-stack">Go · Gin · PostgreSQL · React · MapLibre GL · Expo / React Native · TypeScript · Prometheus</p>
-        <p class="case-links">
-          <a href="https://github.com/iochieng1/Aura-Risk" target="_blank" rel="noopener noreferrer">Source<span class="sr-only"> code for AuraRisk (opens in a new tab)</span></a>
-          <a href="#engineering-notes">Engineering notes</a>
-        </p>
-      </article>
 
       <article class="case case-featured">
         <div class="case-head">
@@ -331,6 +290,48 @@
         <p class="case-links">
           <a href="https://github.com/iochieng1/paybridge" target="_blank" rel="noopener noreferrer">Source<span class="sr-only"> code for PayBridge (opens in a new tab)</span></a>
           <a href="https://paybridge-api-1s9j.onrender.com/docs" target="_blank" rel="noopener noreferrer">API docs<span class="sr-only"> for PayBridge (opens in a new tab)</span></a>
+        </p>
+      </article>
+
+      <article class="case case-featured">
+        <div class="case-head">
+          <h3>AuraRisk</h3>
+          <span class="case-code">Personal project · Sole developer</span>
+        </div>
+        <p>A climate-risk platform that gives communities localised flood
+          risk, early warnings and community disaster reports, on the web
+          and on mobile.</p>
+        <dl class="case-detail">
+          <div>
+            <dt>Problem</dt>
+            <dd>People in flood-prone areas need local, timely warnings,
+              not just a regional forecast.</dd>
+          </div>
+          <div>
+            <dt>Approach</dt>
+            <dd>A Go API scores flood risk from Open-Meteo rainfall, soil
+              moisture and weather codes, and serves community reports. A
+              React web map and an Expo mobile app share one TypeScript
+              client.</dd>
+          </div>
+          <div>
+            <dt>Key decision</dt>
+            <dd>Weather is cached per ~2&nbsp;km grid cell with a
+              stale-data fallback, and alerts are never sent from stale
+              data. The score is labelled as a heuristic, with confidence
+              capped at medium until it's calibrated.</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd>Pilot stage: not yet a safety-critical warning system.
+              Security and reliability hardening is merged. Calibrating the
+              risk model is next.</dd>
+          </div>
+        </dl>
+        <p class="case-stack">Go · Gin · PostgreSQL · React · MapLibre GL · Expo / React Native · TypeScript · Prometheus</p>
+        <p class="case-links">
+          <a href="https://github.com/iochieng1/Aura-Risk" target="_blank" rel="noopener noreferrer">Source<span class="sr-only"> code for AuraRisk (opens in a new tab)</span></a>
+          <a href="#engineering-notes">Engineering notes</a>
         </p>
       </article>
 
@@ -462,11 +463,13 @@
       <article class="case">
         <div class="case-head">
           <h3>Ben's Tailoring Platform</h3>
-          <span class="case-code">Client build · Sole developer</span>
+          <span class="case-code">Client build · With a development partner</span>
         </div>
-        <p>A complete digital presence for a Qatar-based tailoring
-          business: production website, SEO, backend services and light
-          business automation, built end to end.</p>
+        <p>A digital presence for a Qatar-based tailoring business:
+          production website, SEO, backend services and light business
+          automation, built and delivered with a development partner. The
+          client managed the site after handover, and it is no longer
+          online.</p>
         <p class="case-stack">JavaScript · Node.js</p>
       </article>
 
