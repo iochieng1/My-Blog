@@ -59,6 +59,7 @@
     <a class="rail-mark" href="#top" aria-label="Ian Ochieng — back to top">IO</a>
     <nav class="rail-nav" aria-label="Sections">
       <a href="#about"><span>About</span></a>
+      <a href="#services"><span>Hire me</span></a>
       <a href="#stack"><span>Stack</span></a>
       <a href="#work"><span>Experience</span></a>
       <a href="#projects"><span>Projects</span></a>
@@ -102,13 +103,14 @@
         </div>
         <div class="ledger-row">
           <dt>Available for</dt>
-          <dd>Freelance backend &amp; full-stack projects</dd>
+          <dd>Freelance projects, full-time · <a href="#services">See services</a></dd>
         </div>
       </dl>
 
       <div class="hero-links">
         <a class="hero-cta" href="resume.html">Resume</a>
         <a href="mailto:ochieng1044@gmail.com">Email</a>
+        <a href="https://wa.me/254714667385?text=Hi%20Ian%2C%20I%20have%20a%20project%20I%27d%20like%20to%20discuss." target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
         <a href="https://www.linkedin.com/in/ian-ochieng/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
         <a href="https://github.com/iochieng1" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
         <a href="https://dev.to/iochieng1" target="_blank" rel="noopener noreferrer">Dev.to<span class="sr-only"> (opens in a new tab)</span></a>
@@ -143,6 +145,62 @@
         reminders and booked appointments. Knowing how public institutions
         actually work lets me design systems that fit their processes
         instead of working around them.
+      </p>
+    </section>
+
+    <section id="services" class="block">
+      <h2>Hire me</h2>
+      <p class="block-lede">I'm available full-time for freelance projects.
+        Prices below are starting points for a typical project in Kenya;
+        every project is quoted after a short conversation about scope,
+        and prices can be negotiated.</p>
+
+      <article class="case">
+        <div class="case-head">
+          <h3>M-Pesa payment integration</h3>
+          <span class="case-code">From KES 10,000</span>
+        </div>
+        <p>Daraja STK Push, C2B and B2C added to your website or app, with
+          callbacks that can't credit a payment twice and a reconciliation
+          job for callbacks that never arrive. See
+          <a href="#projects">PayBridge</a> for how I build it.</p>
+      </article>
+
+      <article class="case">
+        <div class="case-head">
+          <h3>SMS &amp; USSD services</h3>
+          <span class="case-code">Quoted per project</span>
+        </div>
+        <p>Customer notifications, reminders and USSD menus that work on
+          any phone, built on Africa's Talking.</p>
+      </article>
+
+      <article class="case">
+        <div class="case-head">
+          <h3>Business websites</h3>
+          <span class="case-code">From KES 20,000</span>
+        </div>
+        <p>Fast, responsive sites with SEO basics, contact or booking
+          forms, and M-Pesa checkout when you need to take payments online
+          (from KES 60,000 with checkout).</p>
+      </article>
+
+      <article class="case">
+        <div class="case-head">
+          <h3>Backend APIs &amp; web applications</h3>
+          <span class="case-code">From KES 100,000</span>
+        </div>
+        <p>Custom APIs, dashboards and internal tools in Go or
+          TypeScript/Node.js on PostgreSQL, with tests, CI and monitoring
+          from the start.</p>
+      </article>
+
+      <p class="more-link">
+        To start a project, email
+        <a href="mailto:ochieng1044@gmail.com?subject=Project%20enquiry">ochieng1044@gmail.com</a>
+        or message me on
+        <a href="https://wa.me/254714667385?text=Hi%20Ian%2C%20I%20have%20a%20project%20I%27d%20like%20to%20discuss." target="_blank" rel="noopener noreferrer">WhatsApp (+254 714 667 385)<span class="sr-only"> (opens in a new tab)</span></a>
+        with a short description of what you need.
       </p>
     </section>
 
@@ -233,14 +291,15 @@
         </div>
         <p class="entry-kind">Self-employed · Client work</p>
         <p>
-          Working directly with business owners as sole developer: scoping
-          what the business needs, then designing, building and deploying
-          the system, and supporting it after launch.
+          Working with business owners to scope what the business needs,
+          then designing, building and delivering the system, on my own or
+          with a development partner.
         </p>
         <ul class="entry-points">
-          <li>Built the production website, SEO and backend services for
-            Ben's Tailoring, a Qatar-based tailoring business, including
-            light automation of its day-to-day operations.</li>
+          <li>Built and delivered, with a development partner, the
+            production website, SEO and backend services for Ben's
+            Tailoring, a Qatar-based tailoring business, including light
+            automation of its day-to-day operations.</li>
         </ul>
       </article>
     </section>
@@ -249,48 +308,6 @@
       <h2>Projects</h2>
 
       <h3 class="subhead" id="personal-projects">Featured projects</h3>
-
-      <article class="case case-featured">
-        <div class="case-head">
-          <h3>AuraRisk</h3>
-          <span class="case-code">Personal project · Sole developer</span>
-        </div>
-        <p>A climate-risk platform that gives communities localised flood
-          risk, early warnings and community disaster reports, on the web
-          and on mobile.</p>
-        <dl class="case-detail">
-          <div>
-            <dt>Problem</dt>
-            <dd>People in flood-prone areas need local, timely warnings,
-              not just a regional forecast.</dd>
-          </div>
-          <div>
-            <dt>Approach</dt>
-            <dd>A Go API scores flood risk from Open-Meteo rainfall, soil
-              moisture and weather codes, and serves community reports. A
-              React web map and an Expo mobile app share one TypeScript
-              client.</dd>
-          </div>
-          <div>
-            <dt>Key decision</dt>
-            <dd>Weather is cached per ~2&nbsp;km grid cell with a
-              stale-data fallback, and alerts are never sent from stale
-              data. The score is labelled as a heuristic, with confidence
-              capped at medium until it's calibrated.</dd>
-          </div>
-          <div>
-            <dt>Status</dt>
-            <dd>Pilot stage: not yet a safety-critical warning system.
-              Security and reliability hardening is merged. Calibrating the
-              risk model is next.</dd>
-          </div>
-        </dl>
-        <p class="case-stack">Go · Gin · PostgreSQL · React · MapLibre GL · Expo / React Native · TypeScript · Prometheus</p>
-        <p class="case-links">
-          <a href="https://github.com/iochieng1/Aura-Risk" target="_blank" rel="noopener noreferrer">Source<span class="sr-only"> code for AuraRisk (opens in a new tab)</span></a>
-          <a href="#engineering-notes">Engineering notes</a>
-        </p>
-      </article>
 
       <article class="case case-featured">
         <div class="case-head">
@@ -331,6 +348,48 @@
         <p class="case-links">
           <a href="https://github.com/iochieng1/paybridge" target="_blank" rel="noopener noreferrer">Source<span class="sr-only"> code for PayBridge (opens in a new tab)</span></a>
           <a href="https://paybridge-api-1s9j.onrender.com/docs" target="_blank" rel="noopener noreferrer">API docs<span class="sr-only"> for PayBridge (opens in a new tab)</span></a>
+        </p>
+      </article>
+
+      <article class="case case-featured">
+        <div class="case-head">
+          <h3>AuraRisk</h3>
+          <span class="case-code">Personal project · Sole developer</span>
+        </div>
+        <p>A climate-risk platform that gives communities localised flood
+          risk, early warnings and community disaster reports, on the web
+          and on mobile.</p>
+        <dl class="case-detail">
+          <div>
+            <dt>Problem</dt>
+            <dd>People in flood-prone areas need local, timely warnings,
+              not just a regional forecast.</dd>
+          </div>
+          <div>
+            <dt>Approach</dt>
+            <dd>A Go API scores flood risk from Open-Meteo rainfall, soil
+              moisture and weather codes, and serves community reports. A
+              React web map and an Expo mobile app share one TypeScript
+              client.</dd>
+          </div>
+          <div>
+            <dt>Key decision</dt>
+            <dd>Weather is cached per ~2&nbsp;km grid cell with a
+              stale-data fallback, and alerts are never sent from stale
+              data. The score is labelled as a heuristic, with confidence
+              capped at medium until it's calibrated.</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd>Pilot stage: not yet a safety-critical warning system.
+              Security and reliability hardening is merged. Calibrating the
+              risk model is next.</dd>
+          </div>
+        </dl>
+        <p class="case-stack">Go · Gin · PostgreSQL · React · MapLibre GL · Expo / React Native · TypeScript · Prometheus</p>
+        <p class="case-links">
+          <a href="https://github.com/iochieng1/Aura-Risk" target="_blank" rel="noopener noreferrer">Source<span class="sr-only"> code for AuraRisk (opens in a new tab)</span></a>
+          <a href="#engineering-notes">Engineering notes</a>
         </p>
       </article>
 
@@ -462,11 +521,13 @@
       <article class="case">
         <div class="case-head">
           <h3>Ben's Tailoring Platform</h3>
-          <span class="case-code">Client build · Sole developer</span>
+          <span class="case-code">Client build · With a development partner</span>
         </div>
-        <p>A complete digital presence for a Qatar-based tailoring
-          business: production website, SEO, backend services and light
-          business automation, built end to end.</p>
+        <p>A digital presence for a Qatar-based tailoring business:
+          production website, SEO, backend services and light business
+          automation, built and delivered with a development partner. The
+          client managed the site after handover, and it is no longer
+          online.</p>
         <p class="case-stack">JavaScript · Node.js</p>
       </article>
 
@@ -642,13 +703,18 @@
     <footer id="contact" class="block contact">
       <h2>Get in touch</h2>
       <p>
-        Open to freelance backend and full-stack work, and to
-        conversations about roles where the two overlap.
+        Available full-time for freelance projects, and open to
+        conversations about backend and full-stack roles. Prices can be
+        negotiated; see <a href="#services">Hire me</a> for starting rates.
       </p>
       <dl class="ledger">
         <div class="ledger-row">
           <dt>Email</dt>
           <dd><a href="mailto:ochieng1044@gmail.com">ochieng1044@gmail.com</a></dd>
+        </div>
+        <div class="ledger-row">
+          <dt>WhatsApp</dt>
+          <dd><a href="https://wa.me/254714667385?text=Hi%20Ian%2C%20I%20have%20a%20project%20I%27d%20like%20to%20discuss." target="_blank" rel="noopener noreferrer">+254 714 667 385<span class="sr-only"> (opens in a new tab)</span></a></dd>
         </div>
         <div class="ledger-row">
           <dt>GitHub</dt>
